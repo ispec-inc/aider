@@ -178,7 +178,7 @@ referencing==0.35.1
     #   jsonschema-specifications
 regex==2024.9.11
     # via tiktoken
-requests==2.32.3
+requests==2.33.0
     # via
     #   huggingface-hub
     #   litellm
